@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>sasquatch3D</title>
-<meta name="claude:search" content="Jednostránkový web domácí 3D tiskárny sasquatch3D. Ukazuje, co se tiskne na zakázku, galerii fotek figurek psů podle fotky a vánočních dárků, videa tisku na Prusa XL, jak objednat přes Instagram nebo formulář a odkazy na sítě. Tmavý web s oranžovým logem stopy.">
+<meta name="claude:search" content="Jednostránkový web domácí 3D tiskárny sasquatch3D. Ukazuje, co se tiskne na zakázku, galerii fotek figurek psů podle fotky a vánočních dárků, videa tisku na Prusa XL, ukázky z 3D modelu do hotové figurky, jak objednat přes Instagram nebo formulář a odkazy na sítě. Tmavý web s oranžovým logem stopy.">
 <meta name="description" content="sasquatch3D: 3D tisk pro každého. Tisk na zakázku na Prusa XL. Napiš, co potřebuješ.">
 <link rel="canonical" href="https://saskvoc3d.cz/">
 <meta property="og:title" content="sasquatch3D: 3D tisk pro každého">
@@ -62,6 +62,15 @@ section:not(.alt) .card{background:var(--bg2)}
 .show li{padding-left:28px;position:relative;color:var(--mut)}
 .show li::before{content:"";position:absolute;left:0;top:.55em;width:12px;height:12px;border-radius:3px;background:var(--or)}
 .show li b{color:var(--ink)}
+.duo{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:20px}
+.case{background:var(--bg2);border:1px solid var(--line);border-radius:20px;padding:20px}
+.case .phone{width:min(100%,260px);margin:0 auto 18px}
+.case p{color:var(--mut);margin-top:8px;font-size:16px}
+.pair{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px;margin-bottom:18px}
+.pair figure{margin:0;border-radius:14px;overflow:hidden;background:#111;border:1px solid var(--line)}
+.pair img{width:100%;height:auto;display:block}
+.pair figcaption{padding:8px 12px;font-size:14px;font-weight:700;color:var(--ink)}
+.pair figure:last-child figcaption{color:var(--or)}
 .contact{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:start}
 form{display:grid;gap:14px;background:var(--bg);border:1px solid var(--line);border-radius:20px;padding:24px}
 label{display:grid;gap:6px;font-weight:600;font-size:15px}
@@ -113,7 +122,7 @@ footer img{height:28px;width:auto}
   <p class="lead">3D tisk na zakázku. Dárek, náhradní díl, logo nebo figurka. Napiš, co chceš, a domluvíme se.</p>
   <div class="row">
    <a class="btn" href="#kontakt">Chci něco vytisknout</a>
-   <a class="btn ghost" href="#ukazka">Podívat se na tisk</a>
+   <a class="btn ghost" href="#galerie">Podívat se na práce</a>
   </div>
   <div class="facts">
    <div><b>Prusa XL</b>tiskárna</div>
@@ -144,18 +153,35 @@ footer img{height:28px;width:auto}
  <div class="steps" id="steps"></div>
 </div></section>
 
-<section id="ukazka"><div class="in show">
- <div class="phone"><video src="tisk.mp4" poster="tisk.jpg" muted loop playsinline controls preload="none" aria-label="Video: tisk loga Pancharti Street Band"></video></div>
- <div>
-  <h2>Ukázka: logo pro <em>Pancharti Street Band</em></h2>
-  <p class="sub" style="margin-bottom:0">Kulaté logo kapely, tištěné ve dvou barvách najednou. Bez lepení, bez barvení.</p>
-  <ul>
-   <li><b>Tiskárna:</b> Prusa XL</li>
-   <li><b>Barvy:</b> 2, tiskárna je mění sama</li>
-   <li><b>Vrstva:</b> 0,1 mm, jemný povrch</li>
-  </ul>
-  <p style="margin-top:28px"><a class="btn" href="https://www.instagram.com/saskvoc3d/" target="_blank" rel="noopener">Další tisky na Instagramu</a></p>
+<section id="ukazka"><div class="in">
+ <h2>Ukázky: <em>od nápadu po hotový kus</em></h2>
+ <p class="sub">Dva příklady, jak to u mě vypadá. Model na počítači a pak tisk.</p>
+ <div class="duo">
+  <article class="case">
+   <div class="phone"><video src="videa/seat_tisk.mp4" poster="videa/seat_tisk.jpg" muted loop playsinline controls preload="none" aria-label="Video: tisk obrázku auta Seat"></video></div>
+   <h3>Seat podle fotky</h3>
+   <p>Fotka auta převedená na obrázek z vrstev filamentu. Tiskárna během tisku mění barvy, takže vznikne stínovaný obraz.</p>
+  </article>
+  <article class="case">
+   <div class="pair"><figure><img src="realne/pes_andel_model.jpg" alt="3D model psa s křídly" loading="lazy" width="720" height="900"><figcaption>3D model</figcaption></figure><figure><img src="realne/pes_andel_real.jpg" alt="Hotová figurka psa s křídly, ručně malovaná" loading="lazy" width="720" height="900"><figcaption>Hotová figurka</figcaption></figure></div>
+   <h3>Pes s křídly, na památku</h3>
+   <p>Nejdřív 3D model podle fotek pejska. Pak tisk a ruční malování. Vznikne vzpomínka, kterou si postavíš na poličku.</p>
+  </article>
  </div>
+ <h3 style="margin-top:56px;font-size:28px;font-weight:900">Z modelu do reálu</h3>
+ <div class="duo" style="margin-top:20px">
+  <article class="case">
+   <div class="pair"><figure><img src="realne/pes_vlcak_model.jpg" alt="3D model psa" loading="lazy" width="720" height="900"><figcaption>3D model</figcaption></figure><figure><img src="realne/pes_vlcak_real.jpg" alt="Hotová malovaná figurka psa" loading="lazy" width="720" height="900"><figcaption>Hotová figurka</figcaption></figure></div>
+   <h3>Pejsek podle fotky</h3>
+   <p>Figurka na podstavci se jménem. Ručně domalovaná podle skutečného psa.</p>
+  </article>
+  <article class="case">
+   <div class="pair"><figure><img src="realne/pernicek_model.jpg" alt="3D model perníčku" loading="lazy" width="720" height="900"><figcaption>3D model</figcaption></figure><figure><img src="realne/pernicky_real.jpg" alt="Vytištěné perníčkové ozdoby" loading="lazy" width="720" height="900"><figcaption>Hotové ozdoby</figcaption></figure></div>
+   <h3>Perníčkové ozdoby</h3>
+   <p>Celá deska ozdob najednou, dvoubarevně. Hnědá a bílá jako poleva.</p>
+  </article>
+ </div>
+ <p style="margin-top:32px"><a class="btn" href="https://www.instagram.com/saskvoc3d/" target="_blank" rel="noopener">Další tisky na Instagramu</a></p>
 </div></section>
 
 <section id="kontakt"><div class="in contact">
@@ -205,6 +231,9 @@ const what=[
 ];
 document.getElementById('what').innerHTML=what.map(([i,h,p])=>`<div class="card">${ic[i]}<h3>${h}</h3><p>${p}</p></div>`).join('');
 const gal=[
+ ['ozdoby_jmena','Vánoční ozdoby se jménem'],
+ ['ozdoby_reliefni','Reliéfní ozdoby, duhový filament'],
+ ['darek_jmeno','Dárek se jménem'],
  ['m_pes_andel','Pes andílek, na památku'],
  ['m_buldocek','Buldoček podle fotky'],
  ['m_kokr','Kokršpaněl podle fotky'],
