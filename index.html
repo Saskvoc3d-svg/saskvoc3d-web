@@ -226,7 +226,7 @@ const gal=[
  ['03_kocici_krabicky','Kočičí krabičky']
 ];
 document.getElementById('gal').innerHTML=gal.map(([f,t])=>`<figure><img src="galerie/${f}.jpg" alt="${t}" loading="lazy" width="720" height="900"><figcaption>${t}</figcaption></figure>`).join('');
-const vids=[['pes_jako_figurka','Tvůj pes jako figurka'],['drak_tisk','Kloubový drak, 3 barvy'],['ozdoba_jmeno_tisk','Ozdoba se jménem'],['pernicky_tisk','Perníčkové ozdoby'],['sob_ozdoba_tisk','Ozdoba se sobem']];
+const vids=[['pes_jako_figurka','Tvůj pes jako figurka'],['snehulaci_tisk','Okenní dekorace se sněhuláky'],['stromky_tisk','Načechrané vánoční stromky'],['rohy_dveri_tisk','Vánoční rohy na dveře'],['pernicky_tisk','Perníčkové ozdoby']];
 document.getElementById('vids').innerHTML=vids.map(([f,t])=>`<div><video src="videa/${f}.mp4" poster="videa/${f}.jpg" muted loop playsinline controls preload="none" aria-label="Video: ${t}"></video><p>${t}</p></div>`).join('');
 const steps=[
  ['Napiš mi','Co chceš, jak velké a v jaké barvě. Přidej fotku nebo odkaz na model.'],
