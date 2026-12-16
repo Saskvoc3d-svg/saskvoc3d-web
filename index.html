@@ -246,13 +246,14 @@ const gal=[
  ['12_kuna_policista','Kuna policista'],
  ['07_panenka_cerna','Figurka na podstavci'],
  ['10_panenka_dlouhe_vlasy','Figurka s dlouhými vlasy'],
- ['11_panenka_fialova','Figurka s copem'],
- ['02_tucnak_s_darkem','Tučňák s dárkem'],
- ['04_lisak_s_darkem','Lišák s dárkem'],
- ['05_sob','Sob v šále'],
- ['06_skritek_s_pytlem','Skřítek s pytlem'],
- ['01_hrnky_s_brckem','Hrnky s brčkem'],
- ['03_kocici_krabicky','Kočičí krabičky']
+ ['n_lisak_maleny','Lišák s dárkem, ručně malovaný'],
+ ['n_figurka_svitici','Svítící figurka se sluchátky'],
+ ['n_kocka_svitici','Kočka, svítí ve tmě'],
+ ['n_vaza_duha','Spirálová váza, duhový filament'],
+ ['n_zajic_vajicko','Pruhovaný zajíc a vajíčko'],
+ ['n_jezci_velikonoce','Ježci a velikonoční misky'],
+ ['n_tygrici','Tygříci, série 8 kusů'],
+ ['n_stojan_masle','Stojánek na hrnky s mašlí']
 ];
 document.getElementById('gal').innerHTML=gal.map(([f,t])=>`<figure><img src="galerie/${f}.jpg" alt="${t}" loading="lazy" width="720" height="900"><figcaption>${t}</figcaption></figure>`).join('');
 const vids=[['pes_jako_figurka','Tvůj pes jako figurka'],['snehulaci_tisk','Okenní dekorace se sněhuláky'],['stromky_tisk','Načechrané vánoční stromky'],['rohy_dveri_tisk','Vánoční rohy na dveře'],['pernicky_tisk','Perníčkové ozdoby']];
